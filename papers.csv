@@ -1,0 +1,13 @@
+title,description,domain,difficulty,url
+"Trends, Directions for Further Research, and Some Open Problems of Fractional Calculus","Survey of fractional derivatives, mathematical models and future research directions.",Fractional Calculus,Intermediate,https://arxiv.org/abs/2108.04241
+A Review and Evaluation of Numerical Tools for Fractional Calculus and Fractional Order Control,"Overview of computational tools for fractional derivatives, integration and control systems.",Fractional Calculus,Beginner,https://arxiv.org/abs/1511.07521
+The Graph Fractional Fourier Transform in Hilbert Space,Fractional Fourier transforms for graph signal processing and filtering.,Signal Processing,Advanced,https://arxiv.org/abs/2403.10527
+"Convolution, Product and Correlation Theorems for Simplified Fractional Fourier Transform",Mathematical properties of fractional Fourier transforms and signal analysis.,Signal Processing,Advanced,https://arxiv.org/abs/1803.07381
+Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,Generating meaningful sentence embeddings for semantic similarity and information retrieval.,Natural Language Processing,Intermediate,https://arxiv.org/abs/1908.10084
+Attention Is All You Need,Transformer architecture using attention mechanisms for language processing.,Natural Language Processing,Advanced,https://arxiv.org/abs/1706.03762
+Neural Ordinary Differential Equations,Combining differential equation solvers with continuous-depth neural networks.,Numerical Methods,Advanced,https://arxiv.org/abs/1806.07366
+U-Net: Convolutional Networks for Biomedical Image Segmentation,Deep learning architecture for identifying regions in biomedical images.,Computer Vision,Intermediate,https://arxiv.org/abs/1505.04597
+WaveNet: A Generative Model for Raw Audio,"Neural networks for audio signal modelling, speech synthesis and waveform generation.",Signal Processing,Intermediate,https://arxiv.org/abs/1609.03499
+Adam: A Method for Stochastic Optimization,Adaptive gradient-based optimization algorithm for training machine learning models.,Optimization,Beginner,https://arxiv.org/abs/1412.6980
+Fourier Neural Operator for Parametric Partial Differential Equations,Machine learning techniques for solving families of partial differential equations.,Numerical Methods,Advanced,https://arxiv.org/abs/2010.08895
+Deep Residual Learning for Image Recognition,Residual connections for training deep neural networks for image classification.,Computer Vision,Intermediate,https://arxiv.org/abs/1512.03385
