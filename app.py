@@ -174,8 +174,7 @@ comparison = pd.DataFrame({
 
 st.dataframe(comparison, hide_index=True)
 
-st.bar_chart(
-    comparison.set_index("Method")
+st.image(str(Path(__file__).parent / "evaluation.png"))
 )
 
 st.caption(
